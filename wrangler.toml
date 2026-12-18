@@ -1,0 +1,6 @@
+# Cloudflare Pages configuration for the Ringlora static website.
+# Deploy with: npx wrangler pages deploy . --project-name ringlora
+# Or use the dashboard drag-and-drop upload (see README-HOSTING.md).
+name = "ringlora"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "."

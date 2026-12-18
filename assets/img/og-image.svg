@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0b1f3a"/>
+  <rect x="80" y="80" width="96" height="96" rx="24" fill="#10294d"/>
+  <path d="M108 108c0 30 26 56 56 56l6-16-18-8-8 8c-8-4-14-10-18-18l8-8-8-18z" fill="#f59e0b"/>
+  <text x="80" y="300" font-family="Arial, Helvetica, sans-serif" font-size="84" font-weight="bold" fill="#ffffff">Ringlora</text>
+  <text x="80" y="380" font-family="Arial, Helvetica, sans-serif" font-size="44" fill="#c3d2e4">Never lose a job to a missed call.</text>
+  <text x="80" y="460" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#2dd4bf">Missed-call text-back · Booking · Google reviews</text>
+  <text x="80" y="520" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#8fa5bf">For plumbing &amp; HVAC companies</text>
+</svg>
